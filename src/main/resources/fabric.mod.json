@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "id": "sodiumextrainformation",
+  "version": "${version}",
+  "name": "Sodium Extra Information",
+  "description": "A Sodium addon that adds more in-game information.",
+  "authors": [
+    "anvian"
+  ],
+  "contact": {
+    "sources": "https://github.com/JustHari01/Sodium-Extra-Information-1.20.1-Fabric-Backport",
+    "issues": "https://github.com/JustHari01/Sodium-Extra-Information-1.20.1-Fabric-Backport/issues"
+  },
+  "custom": {
+    "modmenu": {
+      "parent": {
+        "id": "sodium"
+      },
+      "links": {
+        "modmenu.curseforge": "https://www.curseforge.com/minecraft/mc-mods/sodium-extra-information",
+        "modmenu.modrinth": "https://modrinth.com/mod/sodium-extra-information"
+      }
+    }
+  },
+  "license": "GPL-3.0-or-later",
+  "icon": "sodiumextrainformation.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "net.anvian.sodiumextrainformation.SodiumExtraInformationClient"
+    ]
+  },
+  "mixins": [
+    "sodiumextrainformation.mixins.json"
+  ],
+  "accessWidener": "sodiumextrainformation.accesswidener",
+  "depends": {
+    "fabricloader": ">=0.16.14",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "fabric-api": "*",
+    "sodium": "0.5.13",
+    "sodium-extra": "0.5.9"
+  }
+}

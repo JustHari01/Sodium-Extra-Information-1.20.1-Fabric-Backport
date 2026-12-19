@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "package": "net.anvian.sodiumextrainformation.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "client": [
+    "SodiumExtraGameOptionPagesMixin",
+    "SodiumExtraHudMixin",
+    "EndTickMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
